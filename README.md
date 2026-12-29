@@ -8,8 +8,7 @@
 * **Faurel Ridho Permana** — NPM: 24312107
 * **Jefry Altaqqiyuddin** — NPM: 24312109
 * **Alfin Triwahyudi** — NPM: 24312135
-* **M. Rizky Arya Seto** — NPM: 24312187
-* **Ferdi Kurniawan** — NPM: 24312108
+
 
 ---
 
